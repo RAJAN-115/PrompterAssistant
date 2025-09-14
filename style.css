@@ -1,0 +1,30 @@
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
+}
+.header {
+  grid-column-start: 1;
+  grid-column-end: 4;
+  background-color: lightcoral;
+}
+.prompt-input {
+  grid-column-start: 2;
+  grid-column-end: 3;
+  background-color: rgb(21, 170, 21);
+}
+.favorites {
+  grid-column-start: 1;
+
+  background-color: rgb(4, 0, 255);
+}
+.results{
+  grid-column-start: 2;
+  grid-column-end: 3;
+  background-color: red;
+}
+.footer{
+  grid-column-start: 1;
+  grid-column-end: 4;
+  background-color: rgb(165, 23, 106);
+}
